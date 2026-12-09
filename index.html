@@ -1,440 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <title>Gabriel Gilini - Resume</title>
   <meta charset="utf-8">
-
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css?family=Montserrat|Raleway">
-  <style type="text/css">
-    body {
-      width: 800px;
-      font-family: "Raleway", sans-serif;
-      margin: 0 auto;
-    }
-
-    a {
-      color: rgb(121, 75, 196);
-    }
-
-    p,
-    li {
-      text-align: justify;
-    }
-
-    li {
-      margin-bottom: 1em;
-    }
-
-    h1, h2, h3 {
-      font-family: 'Montserrat', sans-serif;
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Gilini | Senior Software Engineer</title>
+  <style>
+    :root { color: #202624; background: #fff; font: 100%/1.55 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { max-width: 48rem; margin: auto; padding: clamp(1.25rem, 5vw, 3.5rem); }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1 { font: bold clamp(2.4rem, 7vw, 4rem)/1.05 Georgia, serif; }
+    h2 { margin: 1.7rem 0 .65rem; padding-top: .6rem; border-top: 1px solid #b7c7c0; font-size: 1.15rem; }
+    h3 { margin-top: 1rem; font-size: 1.02rem; }
+    .title { margin: .4rem 0; color: #185543; font-size: 1.25rem; font-weight: 600; }
+    .details, .dates { color: #465550; font-size: .9rem; }
+    .details { display: flex; gap: .25rem 1rem; flex-wrap: wrap; }
+    .summary { margin: 1.1rem 0 0; }
+    a { color: #185543; text-underline-offset: .18em; }
+    ul { padding-left: 1.2rem; margin-top: .35rem; }
+    li + li, .compact p + p { margin-top: .3rem; }
+    @page { size: A4; margin: 17mm 19mm; }
+    @media print {
+      :root { font: 10.5pt/1.4 Arial, sans-serif; }
+      body { max-width: none; padding: 0; }
+      h1 { font-size: 32pt; }
+      h2 { margin: 1.1rem 0 .4rem; }
+      article, .compact, li { break-inside: avoid; }
+      h2, h3, .dates { break-after: avoid; }
+      .earlier { break-before: page; }
     }
   </style>
-
-  <script>
-    (function (i, s, o, g, r, a, m) {
-      i['GoogleAnalyticsObject'] = r;
-      i[r] = i[r] || function () {
-        (i[r].q = i[r].q || []).push(arguments)
-      }, i[r].l = 1 * new Date();
-      a = s.createElement(o),
-        m = s.getElementsByTagName(o)[0];
-      a.async = 1;
-      a.src = g;
-      m.parentNode.insertBefore(a, m)
-    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-    ga('create', 'UA-41621147-1', 'gabrielgilini.github.io');
-    ga('send', 'pageview');
-  </script>
-
 </head>
-
 <body>
-
-  <h1>Resume</h1>
-  <h2>Gabriel Gilini</h2>
-
-  <section>
-    <h3>Contact Info</h3>
-
-    <ul>
-      <li>
-        Email:
-        <a href="mailto: gabrielgilini@gmail.com">gabrielgilini@gmail.com</a>
-      </li>
-      <li>Phone: +420 739 040 427</li>
-      <li>Prague - Czech Republic</li>
-    </ul>
-  </section>
-
-  <section>
-
-    <h3>Outline</h3>
-    <p>Battle-hardened software engineer with a great mind for business and a keen sense to marketing. Originally from
-      Brazil, but living in Prague on a working visa. 16+ years since my first paid dev gig, diverse experience.</p>
-
-    <h3>My story</h3>
-    <p>I've been writing code since I got my first computer at 13. First some silly mIRC scripts to print a colorful
-      laugh or the current track playing on WinAmp. But soon after I was looking at a C college textbook PDF trying to
-      build my first programs and struggling to deal with those nasty double pointers.</p>
-    <p>Going to Computer Science school was a no-brainer. Finishing was another story, though. I've ended up dropping
-      out during the 6th semester to run my first startup after being invited by 4 seniors.</p>
-    <p>It failed, as it usually does. So I moved to São Paulo and started working on this brand new agency focused on
-      the ad industry. We grew, I got offered partner status and some shares and became the tech lead of a team with
-      around 15 devs.</p>
-    <p>Sometime later I went my separate way, started another business with a friend, but ended up stepping away to take care
-      of my health.</p>
-    <p>Moved to the beautiful island of Florianópolis, started my own consultancy business and wore every hat that was
-      required of me during that time until I decided I wanted to be part of a team again. By chance a friend who was
-      already at STRV told me they were hiring, and that's how I ended up in Prague.</p>
-    <p>Oh, and from Jan 2014 to Dec 2016 I partnered with a good friend to help run his underground electronic music
-      party. I would do most of the business part while he took care of the art, it taught me a lot.</p>
-  </section>
-
-  <section>
-    <h3>Main strengths</h3>
-    <ul>
-      <li>Good communication skills.</li>
-      <li>Strong and broad technical knowledge.</li>
-      <li>Quick learner.</li>
-      <li>Multidisciplinary.</li>
-      <li>Eager to take responsibilities.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h3>Education</h3>
-
-    <ul>
-      <li> <strong>BSc in Computer Science</strong>
-        <br />
-        Universidade Estadual de Londrina (UEL)
-        <br />
-        Londrina, PR, Brazil.
-        <br />
-        2006-2009 (unfinished)
-        <br />
-      </li>
-    </ul>
-  </section>
-
-  <section>
-    <h3>Technical Summary</h3>
-
-    <ul>
-      <li>
-        <strong>Programming languages:</strong>
-        Very proficient in JavaScript, TypeScript, PHP, Shell, Node and Ruby (also Rails). Decent at Go and Python. 
-        Wrote some code in C, C++, C#, and PowerShell. Willing to learn other languages.
-      </li>
-      <li>
-        <strong>Cloud:</strong>
-        Working experience with Kubernetes, Azure DevOps, Amazon AWS, Google Cloud Platform. Designed, built, deployed, and maintained (as on-call engineer) microservices in a distributed ecosystem.
-      </li>
-      <li>
-        <strong>AI/ML:</strong>
-        Worked alongside a Data Scientist on a model for social network matching, had some experience with pandas and numpy. Wrote a python service that ran the model and cached the results in a Redis database for webservice consumption.
-        Currently studying ML deployments using Tensorflow.
-      </li>
-      <li>
-        <strong>JavaScript frameworks/libraries:</strong>
-        I have experience with most of the largest JS libraries, built a lot of tools from scratch in Vanilla JS and
-        worked 3+ years with React. On node-land I've worked a lot with express, a couple projects in FeatherJS, some
-        Koa and Sails experience.
-      </li>
-      <li>
-        <strong>Others:</strong>
-        CodeQL, semgrep, CSS (including animations and other CSS3 stuff), webpack, git, Docker.
-      </li>
-      <li>
-        <strong>Databases:</strong>
-        PostgreSQL, Redis, MySQL, MariaDB, SQLite, MongoDB.
-      </li>
-      <li>
-        <strong>Webservers:</strong>
-        Apache, Nginx, Node.
-      </li>
-      <li>
-        <strong>Spoken languages:</strong>
-        Portuguese (native), English (fluent), Italian (basic), Spanish (basic), Czech (of a 3 year-old)
-      </li>
-    </ul>
-  </section>
-
-  <section>
-    <h3>Employment History (most relevant experiences)</h3>
-
-    <ul>
-      <li>
-        <strong><a href="https://Microsoft.com/" target="_blank">Microsoft</a><br />
-          Senior Software Engineer
-          <br />
-          Apr, 2023 - Current
-          <br /></strong>
-          <p>Implemented the use of CodeQL static analysis tool in the largest repositories of Azure Core. Worked with the GitHub team on troubleshooting CodeQL issues and implementing new features.</p>
-          <p>Co-authored a tool for detecting Critical Code Paths and cross-reference the data with Code Coverage reports to identify critical code that are lacking tests. Acted as on-call engineer for Azure Core Engineering Services.</p>
-          <p>Wrote extensive documentation on running CodeQL analyses on large monorepos which was requested and consulted by other teams within Azure for saving time in implementing their own solutions.</p>
-      </li>
-      <li>
-        <strong><a href="https://outreach.io/" target="_blank">Outreach</a><br />
-          Staff Software Engineer
-          <br />
-          Apr, 2021 - Jan, 2023
-          <br /></strong>
-        <p>
-          Took part in the major effort of decomposing the old Rails monolith into several microservices in Go.
-        </p>
-        <p>Wrote technical documentation and proposals for the implementation of new services.</p>
-        <p>Designed, led implementation and acted as on-call engineer for a distributed system for handling webhooks for the entire Outreach platform.</p>
-        <p>Designed the decomposed emailing microservice for the Outreach platform.</p>
-      </li>
-      <li>
-        <strong><a href="https://strv.com/" target="_blank">STRV</a><br />
-          Backend Developer
-          <br />
-          Aug, 2018 - Apr, 2021
-          <br /></strong>
-        <p>
-          We build a ton of cool products at STRV. Ever since I joined, I had the opportunity of solving interesting technical challenges that I would totally tell wasn't it for the NDA I signed ;)
-        </p>
-        <p>
-          I've also gave internal talks and collaborated with super smart people every day. It showed me once again how good it feels to be in a group of competent people with a nicely tuned culture.
-        </p>
-      </li>
-      <li>
-        <strong>Quark Digital<br />
-          Founder
-          <br />
-          Jun, 2016 - 2019
-          <br /></strong>
-        <p>
-          Consultancy business where I prospected, sold, occasionally managed freelancers and developed. My wife, who is
-          a Project Manager, worked with me for the Rede Globo project.
-        </p>
-        <p>
-          Our main clients/projects were:
-          <a href="http://barrickpuebloviejo.do/" target="_blank">Barrick Pueblo Viejo</a> (via <a
-            href="http://adventures.do/" target="_blank">AdVentures</a>),
-          <a href="https://www.livesity.com/" target="_blank">Sity</a>,
-          and <a href="http://redeglobo.globo.com/" target="_blank">Rede Globo</a>'s <a
-            href="http://falecomaredeglobo.globo.com/" target="_blank">customer</a> <a
-            href="http://falecomog1.globo.com/" target="_blank">service</a> <a
-            href="http://falecomaglobonews.globo.com/" target="_blank">chat bots</a> (delivered and handed over to ad
-          agency).
-        </p>
-      </li>
-      <li>
-        <strong><a href="https://gigster.com/" target="_blank">Gigster (as freelancer)</a><br />
-          Full-stack Software Engineer
-          <br />
-          Jan, 2016 - 2020
-          <br /></strong>
-        <p>
-          Worked with many clients from North America and Europe, alongside people from all over the world.
-        </p>
-        <p>
-          Mostly full-stack work, with an emphasis in React.
-        </p>
-      </li>
-      <li>
-        <strong><a href="http://ppivot.com.br/" target="_blank">Pivot Produtora Digital</a>
-          <br />
-          Software engineer, tech leader, team manager and partner
-          <br />
-          Feb, 2015 - Aug, 2015
-          <br /></strong>
-        <p>
-          Devised a new organizational model for the project teams honing on agile principles in order to improve
-          agility, produtivity and assertivity.
-        </p>
-        <p>
-          Supported project managers with decision making guidance, interviewed job applicants, reviewed work done by
-          less experienced developers and whatever else was needed to help the team.
-        </p>
-      </li>
-      <li>
-        <strong><a href="http://www.wearebrane.com/" target="_blank">Brane</a>
-          <br />
-          Co-founder and Consultant
-          <br />
-          May, 2013 - Jan, 2015
-          <br />
-        </strong>
-        <p>
-          From the blueprints to the actual finished product, helped trim the unnecessary, improve usability, and focus
-          on perceived value as well.
-        </p>
-
-        <p>
-          Worked closely to clients in order to understand their problems and come up with the best solution considering
-          their budget and time constraints.
-        </p>
-
-        <p>
-          Helped finding and fixing application bottlenecks in existing applications.
-        </p>
-
-        <p>
-          Created high-grade HTML, CSS and JS from PSD.
-        </p>
-
-        <p>
-          Developed a web crawler in Node.js to scrape and tag data from job boards.
-        </p>
-
-        <p>
-          Main client: <a href="http://caremessage.org/">CareMessage</a>.
-        </p>
-
-        <p>
-          Technologies: HTML5, CSS3, PHP, Ruby, Rails, Angular.js, Backbone.js, Node, Express, Flatiron, MongoDB,
-          PostgreSQL, Nginx.
-        </p>
-      </li>
-      <li>
-        <strong><a href="http://ppivot.com.br/" target="_blank">Pivot Produtora Digital</a>
-          <br />
-          Software engineer, tech leader, team manager and partner
-          <br />
-          May, 2010 - Apr, 2013
-          <br /></strong>
-        <p>
-          Lead developer in projects big and small.
-        </p>
-        <p>
-          Created several iPad Magazine interactive HTML5 ads.
-        </p>
-        <p>
-          Developed JavaScript components to be used in all projects. I.e.: Custom select controls, custom scrollbar,
-          finger swipe pagination, etc.
-        </p>
-        <p>
-          Created an MV* framework for a major automobile company before Backbone.js and Angular.js became well known
-          (2010).
-        </p>
-        <p>
-          Development and maintenance of systems and tools to aid developers, improve workflow and build a solid
-          development infrastructure.
-        </p>
-        <p>
-          Administered about half a dozen of webservers, monitored using Nagios, handled DNS settings, CDN (Akamai).
-        </p>
-        <p>
-          Worked on audio and video manipulation using ffmpeg.
-        </p>
-        <p>
-          Creation of standards, hiring tests, hiring interviews, technical training.
-        </p>
-        <p>
-          Responsible for high profile technical decisions both in clients' projects and internally.
-        </p>
-        <p>
-          Technologies: Shell, PHP, HTML5, CSS3, git hooks, vanilla JavaScript, jQuery, GreenSock, Skrollr, Backbone.js,
-          Photoshop, InDesign, Nagios, ffmpeg.
-        </p>
-      </li>
-      <li>
-        <strong><a href="http://www.munchly.com/" target="_blank">Munchly</a>
-          <br />
-          Freelance contractor
-          <br />
-          Nov, 2010</strong>
-
-        <p>
-          Worked on payment fulfillment workflow on the mobile app that allows people to buy concessions at sports
-          events via their smartphone browser.
-        </p>
-        <p>
-          Fixed cross-browser issues on the mobile app.
-        </p>
-        <p>
-          Technologies: Python, Django, JavaScript, HTML, CSS.
-      </li>
-      <li>
-        <strong>UsoSim
-          <br />
-          Co-founder
-          <br />
-          Feb, 2007 - Mar, 2009
-          <br /></strong>
-        <p>
-          Worked in every possible role from conception of a system to improve websites' usability via accurate metrics
-          and contextualized help.
-        </p>
-        <p>
-          Built a business model, marketing plan, planned releases in eXtreme Programming methodology.
-        </p>
-        <p>
-          Architected the core functionality of our product &mdash; learn.do &mdash; and led the development in vanilla
-          JavaScript.
-        </p>
-        <p>
-          Translated CakePHP's core messages to pt-br.
-        </p>
-        <p>
-          Technologies: Shell, PHP, HTML, CSS, JavaScript.
-        </p>
-      </li>
-    </ul>
-  </section>
-
-  <section>
-    <h3>Talks and conferences (pt-br)</h3>
-    <p>I've given several talks while working at Pivot: <br />
-      <ul>
-        <li><a
-            href="https://docs.google.com/presentation/d/1djEwm6S-mnOFfnQEw2P5UVRDZ9O_fzmW4PrK5X_jPZg/edit?usp=sharing"
-            target="_blank">Pivot Workflow (for developers)</a></li>
-        <li><a
-            href="https://docs.google.com/presentation/d/17y5thlLkU2jNFfjDUNhMhfztbU4zjkEML1Nq90kAPZI/edit?usp=sharing"
-            target="_blank">Basic JavaScript pt 1</a></li>
-        <li><a
-            href="https://docs.google.com/presentation/d/16fxGPIjZ_Y2ploe-ESEa0zwooAGpy0CGMYi6y8pitqA/edit?usp=sharing"
-            target="_blank">Basic JavaScript pt 2</a></li>
-        <li><a
-            href="https://docs.google.com/presentation/d/15WOk5YSCOMI0TO4ZEpJi7lYhZ37fbNqzHwghdu0H9gM/edit?usp=sharing"
-            target="_blank">Circular References and Memory Leaks in JavaScript</a></li>
-      </ul>
-    </p>
-    <p>
-      <strong><a href="http://devday.devisland.com/" target="_blank">DEVDAY 2013</a> (October 2013)</strong><br />
-      <strong>Title</strong>: Chef ou Puppet? O Dilema do DevOps iniciante. (Chef or Puppet? The beginner DevOps
-      dilemma.)<br />
-      <strong>Authors</strong>: Gabriel Gilini &amp; Daniel Naves de Carvalho<br />
-      <strong>Slides</strong>: <a href="http://branelabs.github.io/talks/devday_2013/" target="_blank"
-        title="Chef ou Puppet? O Dilema do DevOps Iniciante.">http://branelabs.github.io/talks/devday_2013</a>
-    </p>
-  </section>
-
-  <section>
-    <h3>Awards</h3>
-    <p>
-      <strong>Silver Cannes Lion &mdash; Media</strong> <br />
-      <strong>Project:</strong> <a href="https://vimeo.com/66245261" target="_blank">Missing Children</a><br />
-      <strong>Role:</strong> Developed Google Chrome extension and backend services<br />
-      <strong>Press (pt-br):</strong>
-      <a href="http://cannes.meioemensagem.com.br/cobertura/2013/cannes/leoes/media/Missing-children"
-        target="_blank">Meio e Mensagem</a>,
-      <a href="http://www.ccsp.com.br/site/ultimas/64447/Cannes-Lions-2013" target="_blank">CCSP</a>
-  </section>
-
-  <section>
-    <h3>Extracurricular Activities</h3>
-    <ul>
-      <li>
-        You can check my personal projects and contributions at GitHub.
-        <br />
-        URL:
-        <a href="https://github.com/gabrielgilini" target="_blank">https://github.com/gabrielgilini</a>
-        .
-      </li>
-      <li>
-        Aspiring drummer.
-      </li>
-    </ul>
-  </section>
+  <header>
+    <h1>Gabriel Gilini</h1>
+    <p class="title">Senior Software Engineer</p>
+    <div class="details">
+      <span>São Paulo, Brazil</span>
+      <a href="mailto:gabrielgilini@gmail.com">gabrielgilini@gmail.com</a>
+      <a href="https://github.com/gabrielgilini">GitHub</a>
+      <a href="https://www.linkedin.com/in/gabrielgilini/">LinkedIn</a>
+    </div>
+    <p class="summary">I build backend systems and the tools engineers use to ship them. At Outreach I led development of the service that delivered webhooks across the platform. At Microsoft I helped Azure engineers find critical code that lacked tests. I’m also a drummer who records at home, and I want to bring that engineering experience to the tools musicians use to practice and record.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Experience</h2>
+      <article>
+        <h3>Lexis Create+ (formerly Henchman) · Senior Software Engineer, contract</h3>
+        <p class="dates">Mar 2026 – present</p>
+        <ul>
+          <li>Led the migration of every Henchman service from v2 to v3 of LLM Proxy, the AI gateway.</li>
+          <li>Designed and rolled out a spec-driven development (SDD) workflow in Claude Code that takes product requirements through a reviewed technical spec to a draft pull request. In two months, three document management teams used it to specify 88 stories and bugs assigned to 12 engineers.</li>
+          <li>Regularly present our team’s work to engineers across the organization. I’ve given several demos of the SDD workflow and have talks scheduled on the Lexis Create+ MCP Connector, which our team is finalizing.</li>
+          <li>Wrote the team’s onboarding guide for new engineers and its handbook for engineers on call.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Microsoft · Senior Software Engineer</h3>
+        <p class="dates">Apr 2023 – Feb 2026 · Prague</p>
+        <ul>
+          <li>Rolled out CodeQL static analysis across Azure Core’s largest repositories. Worked with GitHub engineers to resolve issues and add features, then documented the setup for other Azure teams.</li>
+          <li>Co-built a tool that matched critical code paths against test coverage so teams could see where tests were missing. Served on call for Azure Core Engineering Services.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Outreach · Staff Software Engineer</h3>
+        <p class="dates">Apr 2021 – Jan 2023 · Prague</p>
+        <ul>
+          <li>Designed the platform-wide webhook delivery system, led its implementation and supported it on call.</li>
+          <li>Helped split a Rails monolith into Go services and designed the standalone email service.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>STRV · Backend Developer</h3>
+        <p class="dates">Aug 2018 – Apr 2021 · Prague</p>
+        <p>Built backend services for client products and gave internal engineering talks.</p>
+      </article>
+    </section>
+    <section class="earlier compact">
+      <h2>Earlier engineering and leadership</h2>
+      <p><strong>Quark Digital · Founder (2016–2019).</strong> Won clients, scoped projects and wrote software for customers including Rede Globo, where I delivered customer service chatbots.</p>
+      <p><strong>Gigster · Freelance Full-Stack Engineer (2016–2020).</strong> Built React applications with distributed teams for clients in North America and Europe.</p>
+      <p><strong>Pivot Produtora Digital · Tech Lead &amp; Partner (2010–2013, 2015).</strong> Led a team of about 15 developers. Built interactive web experiences, processed audio and video with FFmpeg, and developed the Chrome extension and backend for <a href="https://vimeo.com/66245261">Missing Children</a>, a Silver Cannes Lion winner in Media.</p>
+      <p><strong>Brane · Co-founder (2013–2015).</strong> Worked with clients including CareMessage on product scope, usability and application performance.</p>
+      <p><strong>UsoSim · Co-founder (2007–2009).</strong> Designed and led JavaScript development for learn.do, a product that gave website visitors contextual help.</p>
+    </section>
+    <section class="compact">
+      <h2>Music</h2>
+      <p>I play acoustic and electronic drums. At home I record individual channels from my electronic kit and mix the drums with a vocal mic for remote lessons. From 2014 through 2016, I co-ran an underground electronic music event series, handling the business side while my partner led the artistic direction.</p>
+    </section>
+    <section class="compact">
+      <h2>Technical skills</h2>
+      <p><strong>Software development</strong> · TypeScript, JavaScript, Node.js, React, Go, Ruby on Rails, Python, PHP, shell scripting</p>
+      <p><strong>Infrastructure and data</strong> · Kubernetes, Docker, AWS, Google Cloud, Azure DevOps, PostgreSQL, Redis</p>
+      <p><strong>Developer tools and media</strong> · Claude Code, CodeQL, Semgrep, FFmpeg</p>
+    </section>
+    <section class="compact">
+      <h2>Education and languages</h2>
+      <p>Computer Science coursework, Universidade Estadual de Londrina (2006–2009).</p>
+      <p>Native Portuguese, fluent English. Basic Spanish, Italian and Czech.</p>
+    </section>
+  </main>
 </body>
-
 </html>
