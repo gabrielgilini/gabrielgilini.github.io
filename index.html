@@ -19,6 +19,7 @@
     a { color: #185543; text-underline-offset: .18em; }
     ul { padding-left: 1.2rem; margin-top: .35rem; }
     li + li, .compact p + p { margin-top: .3rem; }
+    .story p + p { margin-top: .65rem; }
     @page { size: A4; margin: 17mm 19mm; }
     @media print {
       :root { font: 10.5pt/1.4 Arial, sans-serif; }
@@ -27,7 +28,6 @@
       h2 { margin: 1.1rem 0 .4rem; }
       article, .compact, li { break-inside: avoid; }
       h2, h3, .dates { break-after: avoid; }
-      .earlier { break-before: page; }
     }
   </style>
 </head>
@@ -41,9 +41,18 @@
       <a href="https://github.com/gabrielgilini">GitHub</a>
       <a href="https://www.linkedin.com/in/gabrielgilini/">LinkedIn</a>
     </div>
-    <p class="summary">I build backend systems and the tools engineers use to ship them. At Outreach I led development of the service that delivered webhooks across the platform. At Microsoft I helped Azure engineers find critical code that lacked tests. I’m also a drummer who records at home, and I want to bring that engineering experience to the tools musicians use to practice and record.</p>
+    <p class="summary">I’m a software engineer based in São Paulo. I’ve founded companies, led engineering teams, and built backend services that I later supported on call. These days my work spans distributed systems and developer tools, from migrating the AI gateway at Lexis Create+ to helping engineers turn product requirements into reviewed code.</p>
   </header>
   <main>
+    <section class="story">
+      <h2>My story</h2>
+      <p>I’ve been writing code since I got my first computer at 13. First came some silly mIRC scripts to print a colorful laugh or tell the channel what I was playing in Winamp. Pretty soon I was working through a PDF of a college C textbook, trying to write my first programs and struggling with those nasty double pointers.</p>
+      <p>Going to study computer science was a no-brainer. Finishing was another story. In my sixth semester, four students who were further along invited me to start a company with them. I dropped out to give it a shot.</p>
+      <p>It failed. I moved to São Paulo and joined a brand-new agency building things for the ad industry. As the agency grew, I became a partner and found myself leading a team of about 15 developers.</p>
+      <p>I later started another business with a friend, then stepped away to take care of my health. Somewhere in there, from 2014 to 2016, a good friend and I also ran an underground electronic music party together. I handled most of the business side. He took care of the art.</p>
+      <p>I moved to the beautiful island of Florianópolis and started my own consultancy. Some days I was finding clients, some days I was writing code, and often I was doing both. Eventually I missed being part of a team. A friend at STRV mentioned they were hiring, and that’s how I ended up in Prague.</p>
+      <p>Prague took me from STRV to Outreach and then Microsoft. In 2026 I moved back to São Paulo. These days I work on Lexis Create+, and outside work you can usually find me behind a drum kit.</p>
+    </section>
     <section>
       <h2>Experience</h2>
       <article>
@@ -85,10 +94,6 @@
       <p><strong>Pivot Produtora Digital · Tech Lead &amp; Partner (2010–2013, 2015).</strong> Led a team of about 15 developers. Built interactive web experiences, processed audio and video with FFmpeg, and developed the Chrome extension and backend for <a href="https://vimeo.com/66245261">Missing Children</a>, a Silver Cannes Lion winner in Media.</p>
       <p><strong>Brane · Co-founder (2013–2015).</strong> Worked with clients including CareMessage on product scope, usability and application performance.</p>
       <p><strong>UsoSim · Co-founder (2007–2009).</strong> Designed and led JavaScript development for learn.do, a product that gave website visitors contextual help.</p>
-    </section>
-    <section class="compact">
-      <h2>Music</h2>
-      <p>I play acoustic and electronic drums. At home I record individual channels from my electronic kit and mix the drums with a vocal mic for remote lessons. From 2014 through 2016, I co-ran an underground electronic music event series, handling the business side while my partner led the artistic direction.</p>
     </section>
     <section class="compact">
       <h2>Technical skills</h2>
